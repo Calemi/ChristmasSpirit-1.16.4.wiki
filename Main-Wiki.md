@@ -4,7 +4,7 @@
 
 ### Christmas Tree  
 A Christmas tree is an entity that when placed, can be decorated using 4 internal slots; one for the start and 3 for the ornaments. The first block/item right-clicked into the tree will become its star. After the star has been placed, right-clicking a block/item will place ornaments. Right-click with an empty hand to remove decorations and the star.  
-The **Christmas Tree** will give nearby players one stack of the **Christmas Spirit** effect, a fully decorated one will give 2 stacks.
+The **Christmas Tree** will give nearby players one stack of the **Holiday Spirit** effect, a fully decorated one will give 2 stacks.
 
 ### Daily Santa Presents  
 Start this event by using executing the command: `/cspirit startDailyGiftEvent` and stop it by executing the command: `/cspirit stopDailyGiftEvent`
@@ -15,8 +15,8 @@ Executing the command: `/cspirit removePresentData` will allow players to receiv
 Executing the command: `/cspirit gift (number)` will give the player a **Santa Present** with a set day value.
 Executing the command: `/cspirit reloadSantaGifts` will reload the "SantaGiftList.json" file. This is useful for refreshing any changes made in the file.
 
-### Christmas Spirit Effect  
-When a player eats holiday baked goods or stands by a **Christmas Tree**, they'll receive the **Christmas Spirit** effect. Sometimes the effect can stack. With this effect active, the items received when opening **Santa Presents** have a greater chance to be something rare. Stacks of the effect increase this chance.
+### Holiday Spirit Effect  
+When a player eats holiday baked goods or stands by a **Christmas Tree**, they'll receive the **Holiday Spirit** effect. Sometimes the effect can stack. With this effect active, the items received when opening **Santa Presents** have a greater chance to be something rare. Stacks of the effect increase this chance.
 
 ### Naughty Effect  
 When a player does a naughty deed, they'll gain the **Naughty** effect.
