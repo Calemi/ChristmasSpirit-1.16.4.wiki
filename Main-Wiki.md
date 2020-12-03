@@ -25,9 +25,11 @@ Here's a list of all naughty deeds
 * Killing a player (that is not on the **Naughty List**)
 * Killing a Wolf, Fox, Cat, Horse, Villager, any baby animal, and any named animal.
 
-Having 5 stacks of the effect will put them on the **Naughty List**
+Having 5 stacks of the effect will put them on the **Naughty List**.
 
 ### Naughty List  
+Having 5 stacks of the effect will put them on the **Naughty List**.
+
 If a player is on the **Naughty List**, they will receive **Lumps of Coal** in their **Santa Presents**. The amount of **Lumps of Coal** can be increased with higher stacks of the **Naughty** effect.
 
 Eating a **Santa Cookie** (hard-to-craft) will remove them from the **Naughty List**.
